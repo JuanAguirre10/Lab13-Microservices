@@ -1,0 +1,4 @@
+com\tecsup\microservices\MicroservicesLabApplication.class
+com\tecsup\microservices\model\Product.class
+com\tecsup\microservices\repository\ProductRepository.class
+com\tecsup\microservices\controller\ProductController.class
